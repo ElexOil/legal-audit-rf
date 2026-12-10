@@ -27,8 +27,7 @@ HARD GATE: нет прогона сканера - нет выводов. Сиг�
 python scripts/scan.py <папка-сайта> [https://сайт] [--json out.json] [--max-pages 12]
 ```
 
-Путь сканера от корня скилла: в DSH это `~/.agents/skills/legal-audit-rf/scripts/scan.py`,
-в Claude Code - `.claude/skills/legal-audit-rf/scripts/scan.py`.
+Путь сканера от корня скилла зависит от агента, все варианты установки в README.
 
 Код выхода 1, если есть критичные сигналы. Годится как гейт перед сдачей сайта.
 
